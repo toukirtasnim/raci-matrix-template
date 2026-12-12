@@ -1,6 +1,6 @@
 # RACI Matrix Template
 
-Free RACI matrix template for project managers and delivery teams (CSV + Markdown, opens in Excel and Google Sheets) with a validator that checks the two rules every RACI chart breaks: exactly one Accountable per task, and at least one Responsible. No sign-up, nothing to install beyond Python 3.
+Free RACI matrix template for project managers and delivery teams: an automated Excel workbook with a live dashboard, plus CSV + Markdown and a validator that checks the two rules every RACI chart breaks: exactly one Accountable per task, and at least one Responsible. No sign-up, nothing to install beyond Python 3.
 
 [![tests](https://github.com/toukirtasnim/raci-matrix-template/actions/workflows/test.yml/badge.svg)](https://github.com/toukirtasnim/raci-matrix-template/actions/workflows/test.yml)
 
@@ -8,6 +8,23 @@ Free RACI matrix template for project managers and delivery teams (CSV + Markdow
 
 **Before:** two people think they approve the budget, nobody owns testing, and the go/no-go meeting discovers it live.
 **After:** one command names every task with two Accountable, no Responsible, or an invalid letter — before the meeting.
+
+## Excel workbook — start here
+
+Open `raci-matrix-template.xlsx`. It has three sheets:
+
+| Sheet | What it does |
+|---|---|
+| **Dashboard** | Live KPI tiles (tasks, roles, tasks OK, tasks to fix, wrong # Accountable, no Responsible), a load-per-role table with overload flags, and charts for Accountable vs Responsible per role and tasks OK vs to fix — all formulas over the matrix |
+| **RACI Matrix** | The matrix itself, pre-filled with the fictional worked example and formatted for 30 task rows. Every letter cell is a dropdown (R/A/C/I/A/R); # Accountable, # Responsible, # Consulted and Verdict columns calculate themselves |
+| **Instructions** | Two-minute guide: the letters, the two rules, overload, adding roles |
+
+Colour does the checking: A is dark teal, A/R purple, R green, C amber, I
+blue-grey. A task with two Accountable or no Responsible turns its counts and
+verdict red, and the Dashboard tasks-to-fix tile rises. Accountable for more
+than 5 tasks flags overload — the same threshold the validator warns on.
+Filters are on, the task column is frozen, and both sheets print landscape
+fit-to-width.
 
 ## Quickstart — value in 5 minutes
 
@@ -44,7 +61,7 @@ python3 raci_check.py my-raci.csv --report raci-report.md
 
 ## Make it yours
 
-1. Copy `raci-matrix.csv` (blank, header only) or `examples/clean-raci.csv` (worked fictional example) and rename the role columns to your roles or people.
+1. Open `raci-matrix-template.xlsx` and replace the fictional example (or copy `raci-matrix.csv` / `examples/clean-raci.csv`), then rename the role columns to your roles or people.
 2. One row per task or decision. One letter per cell: `R`, `A`, `C`, `I`, or `A/R`. Blank means not involved.
 3. Run the validator before you share it. Fix every error it names; warnings are judgement calls.
 
@@ -77,7 +94,7 @@ python3 raci_check.py my-raci.csv --report raci-report.md
 ## FAQ
 
 **Is there a free RACI matrix template?**
-Yes — this one. CSV and Markdown, MIT licensed, no sign-up or email. The CSV opens in Excel, Google Sheets, and LibreOffice.
+Yes — this one. `raci-matrix-template.xlsx` is a proper automated workbook (dashboard, charts, letter dropdowns, red flags for two Accountable or no Responsible), with CSV and Markdown alongside. MIT licensed, no sign-up or email.
 
 **What does RACI stand for?**
 Responsible (does the work), Accountable (owns the outcome), Consulted (input before), Informed (told after).
@@ -109,7 +126,7 @@ Yes, MIT license. Keep the copyright notice and use it anywhere.
 
 ## What it does NOT do
 
-It does not decide who should be Accountable — that is a conversation, and `docs/raci-workshop.md` helps you run it. It does not read Excel `.xlsx` directly; save or export the sheet as CSV first. It does not judge whether the right tasks are listed.
+It does not decide who should be Accountable — that is a conversation, and `docs/raci-workshop.md` helps you run it. The validator does not read `.xlsx` directly; save or export the RACI Matrix sheet as CSV first. It does not judge whether the right tasks are listed.
 
 ## More from this series
 
