@@ -1,0 +1,7 @@
+task,Sponsor,Project manager,Tech lead,Support lead,Finance
+Approve scope and budget,A,R,C,I,C
+Build the checkout change,I,A/R,R,C,I
+Test payments end to end,I,A,R,C,I
+Train support team,I,A,C,R,I
+Go / no-go decision,A,R,C,I,C
+Send launch announcement,I,A/R,C,I,I

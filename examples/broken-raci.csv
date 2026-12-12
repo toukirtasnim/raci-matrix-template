@@ -1,0 +1,6 @@
+task,Sponsor,Project manager,Tech lead,Support lead,Finance
+Approve scope and budget,A,A,C,I,C
+Build the checkout change,I,,C,C,I
+Test payments end to end,I,A,X,C,I
+Train support team,I,A,C,C,C
+Go / no-go decision,,R,C,I,C

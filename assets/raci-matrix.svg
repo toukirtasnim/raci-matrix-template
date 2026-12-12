@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="RACI matrix example: tasks in rows, roles in columns, exactly one Accountable per task">
+  <rect width="1200" height="520" fill="#F7F5F0"/>
+  <text x="60" y="70" font-family="sans-serif" font-size="40" font-weight="bold" fill="#2E3A45">RACI Matrix Template</text>
+  <text x="60" y="112" font-family="sans-serif" font-size="24" fill="#5C6B7A">Exactly one Accountable. At least one Responsible. Checked for you.</text>
+  <g font-family="sans-serif" font-size="22">
+    <rect x="60" y="150" width="1080" height="56" fill="#2E3A45"/>
+    <text x="80" y="187" fill="#FFFFFF">Task</text>
+    <text x="470" y="187" fill="#FFFFFF">Sponsor</text>
+    <text x="620" y="187" fill="#FFFFFF">PM</text>
+    <text x="740" y="187" fill="#FFFFFF">Tech lead</text>
+    <text x="920" y="187" fill="#FFFFFF">Support</text>
+    <rect x="60" y="206" width="1080" height="56" fill="#FFFFFF"/>
+    <text x="80" y="243" fill="#2E3A45">Approve scope and budget</text>
+    <text x="500" y="243" font-weight="bold" fill="#D9A441">A</text>
+    <text x="630" y="243" font-weight="bold" fill="#5FA8A0">R</text>
+    <text x="790" y="243" fill="#7A9BB5">C</text>
+    <text x="960" y="243" fill="#7A9BB5">I</text>
+    <rect x="60" y="262" width="1080" height="56" fill="#EFECE4"/>
+    <text x="80" y="299" fill="#2E3A45">Build the checkout change</text>
+    <text x="500" y="299" fill="#7A9BB5">I</text>
+    <text x="620" y="299" font-weight="bold" fill="#D9A441">A/R</text>
+    <text x="790" y="299" font-weight="bold" fill="#5FA8A0">R</text>
+    <text x="960" y="299" fill="#7A9BB5">C</text>
+    <rect x="60" y="318" width="1080" height="56" fill="#FFFFFF"/>
+    <text x="80" y="355" fill="#2E3A45">Go / no-go decision</text>
+    <text x="500" y="355" font-weight="bold" fill="#D9A441">A</text>
+    <text x="630" y="355" font-weight="bold" fill="#5FA8A0">R</text>
+    <text x="790" y="355" fill="#7A9BB5">C</text>
+    <text x="960" y="355" fill="#7A9BB5">I</text>
+  </g>
+  <rect x="60" y="410" width="1080" height="64" rx="12" fill="#5FA8A0"/>
+  <text x="90" y="452" font-family="sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">Verdict: READY — one A and at least one R on every task</text>
+</svg>
